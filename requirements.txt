@@ -1,0 +1,5 @@
+python-dotenv>=1.0.1
+openai>=1.40.0
+fal-client>=0.5.7
+requests>=2.32.3
+

@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+*.code-workspace
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific
+images/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+output/
+outputs/
+results/
+*.csv
+ledger.csv
+
+# Large dataset files
+dataset_*.json
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Model files
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.h5
+*.pkl
+
+# Secrets
+.env.local
+.env.development
+.env.production
